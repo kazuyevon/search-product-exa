@@ -1,0 +1,7 @@
+customtkinter
+requests
+colored
+tkinter # Souvent inclus par défaut, mais au cas où
+webbrowser # Standard library, pas besoin mais pour la forme
+csv # Standard library
+json # Standard library
